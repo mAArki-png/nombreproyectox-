@@ -1,0 +1,17 @@
+body{ 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+header{ 
+    background-color: red;
+}
+
+main{
+    background-color: green;
+}
+
+footer{
+    background-color: blue;
+}
